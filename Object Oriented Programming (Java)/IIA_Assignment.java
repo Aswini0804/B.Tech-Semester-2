@@ -23,7 +23,7 @@ public class IIA_Assignment {
 
         // Displaying the formatted receipt
         System.out.println("-----------------------------------");
-        System.out.println("Author: Pranav M ; AV.SC.U4CSE26150");
+        System.out.println("Author: Muripinti Aswini ; AV.SC.U4CSE26140");
         System.out.println("======================================");
         System.out.println("DINNER RECEIPT");
         System.out.println("======================================");
